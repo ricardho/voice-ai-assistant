@@ -1,0 +1,24 @@
+# ============================================================
+# Voice AI Assistant — Dependências
+# Instale com: pip install -r requirements.txt
+# ============================================================
+
+# Speech-to-Text: Whisper da OpenAI
+openai-whisper>=20231117
+
+# LLM: ChatGPT via API oficial
+openai>=1.0.0
+
+# Text-to-Speech: Google TTS
+gTTS>=2.4.0
+
+# Gravação de áudio via microfone
+sounddevice>=0.4.6
+scipy>=1.11.0
+numpy>=1.24.0
+
+# Variáveis de ambiente
+python-dotenv>=1.0.0
+
+# Processamento de áudio (dependência do Whisper)
+ffmpeg-python>=0.2.0
